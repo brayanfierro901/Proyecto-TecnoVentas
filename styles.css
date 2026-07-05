@@ -386,30 +386,30 @@ margin-top: -1.5%;
 }
 
 #perromano{
-width: 50%;
-height: 50%;
-border: solid white;
+width: 20vw;
+height: 20vh;
 background-image: url(img/perrito.png);
 background-size: contain;
 background-repeat: no-repeat;
+background-position: center;
 }
 
 #anticristo{
-width: 50%;
-height: 50%;
-border: solid white;
+width: 20vw;
+height: 20vh;
 background-image: url(img/anticristo.png);
 background-size: contain;
 background-repeat: no-repeat;
+background-position: center;
 }
 
 #perrito3{
-width: 50%;
-height: 50%;
-border: solid white;
+width: 20vw;
+height: 20vh;
 background-image: url(img/perrito3png.png);
 background-size: contain;
 background-repeat: no-repeat;
+background-position: center;
 }
 
 .fotos main{
@@ -472,6 +472,7 @@ height: 61%;
 background-image: url(img/facherito.png);
 background-size: contain;
 background-repeat: no-repeat;
+background-position: center;
 }
 
 #navdos{
@@ -582,6 +583,7 @@ height: 61%;
 background-image: url(img/cheems.png);
 background-size: contain;
 background-repeat: no-repeat;
+background-position: center;
 }
 
 #headerdos{
