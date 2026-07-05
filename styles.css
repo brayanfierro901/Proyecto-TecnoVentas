@@ -118,7 +118,10 @@ flex-direction: column
 width: 57%;
 height: 65%;
 background-color: rgba(3, 189, 204);
-
+background-image: url(img/descarga.png);
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
 }
 
 #uno footer il div footer{
@@ -515,22 +518,60 @@ font-size: 2.2vw;
 font-size: 2.2vh;
 }
 
-#circulos{
-width: 15%;
-max-width: 23px;
-height: 77%;
-max-height: 27px;
+#circulouno{
+width: 3.5vmin;
+height: 3.5vmin;
 background-color: rgb(241, 207, 15);
-border-radius: 100%;
+border-radius: 50%;
 display: flex;
 justify-content: center;
 align-items: center;
+background-image: url(img/whatsapp.png);
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
 }
 
-#iconos{
-width: 70%;
-max-width: 17px;
-height: 80%;
+#circulodos{
+width: 3.5vmin;
+height: 3.5vmin;
+background-color: rgb(241, 207, 15);
+border-radius: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+background-image: url(img/instagram.png);
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
+}
+
+#circulotres{
+width: 3.5vmin;
+height: 3.5vmin;
+background-color: rgb(241, 207, 15);
+border-radius: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+background-image: url(img/facebook.png);
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
+}
+
+#circulocuatro{
+width: 3.5vmin;
+height: 3.5vmin;
+background-color: rgb(241, 207, 15);
+border-radius: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+background-image: url(img/twitter.png);
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
 }
 
 #mainuno{
@@ -629,11 +670,18 @@ flex-direction: row;
 position: relative;
 }
 
-#armi{
-height: 100%;
+#seis::before {
+content: "";
+position: absolute;
+top: 0;
+left: 0;
 width: 100%;
-opacity: 50%;
-
+height: 100%;
+background-image: url(img/armi.png);
+background-size: cover;
+background-position: center;
+opacity: 0.5;
+z-index: 1;
 }
 
 #atencionuno{
@@ -667,12 +715,31 @@ max-width: 160px;
 transform: translate(-50%, -50%);
 }
 
-#atencion-a{
+#atencion-uno{
 height: 50%;
 width: 100%;
-display: flex;
-justify-content: center;
-align-items: center;
+background-image: url(img/estetoscopio.png);
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
+}
+
+#atencion-dos{
+height: 50%;
+width: 100%;
+background-image: url(img/jeringa.png);
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
+}
+
+#atencion-tres{
+height: 50%;
+width: 100%;
+background-image: url(img/corazon-cruz.png);
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
 }
 
 #atencion-b{
@@ -691,12 +758,6 @@ justify-content: center;
 align-items: center;
 }
 
-#corazon-cruz{
-height: 100%;
-width: 60%;
-max-width: 70px;
-}
-
 #atencion-c h2{
 font-size: 2vw;
 font-size: 2vh;
@@ -711,12 +772,14 @@ font-size: 2.4vh;
 width: 55%;
 height: 75%;
 max-width: 70px;
+background-color: white;
 }
 
 #jeringa{
 width: 55%;
 height: 80%;
 max-width: 70px;
+background-color: white;
 }
 
 #siete{
@@ -808,13 +871,8 @@ background-color: rgb(254, 196, 0);
 width: 25%;
 height: 100%;
 background-color: rgb(0, 131, 254);
-display: flex;
-justify-content: center;
-align-items: center;
+background-image: url(img/telegram.png);
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
 }
-
-#telegramft{
-width: 50%;
-height: 60%;
-}
- 
