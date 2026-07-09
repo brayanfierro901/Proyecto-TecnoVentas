@@ -1,3 +1,6 @@
+/* ===========================
+   RESET GENERAL
+=========================== */
 *{
     margin:0;
     padding:0;
@@ -6,15 +9,21 @@
 }
 
 body{
-    background:#f8f8f8;
+    background:#f5f7fa;
     color:#333;
 }
 
+/* ===========================
+   CONTENEDOR
+=========================== */
 .container{
     width:90%;
     margin:auto;
 }
 
+/* ===========================
+   HEADER
+=========================== */
 header{
     background:#ffc107;
     padding:18px 0;
@@ -42,6 +51,9 @@ nav a:hover,
     color:#00bcd4;
 }
 
+/* ===========================
+   HERO
+=========================== */
 .hero{
     background:#ffc107;
     color:#fff;
@@ -60,6 +72,9 @@ nav a:hover,
     line-height:1.7;
 }
 
+/* ===========================
+   BOTONES
+=========================== */
 .btn{
     display:inline-block;
     margin-top:30px;
@@ -75,6 +90,9 @@ nav a:hover,
     background:#0097a7;
 }
 
+/* ===========================
+   SERVICIOS
+=========================== */
 .services{
     padding:80px 10%;
 }
@@ -114,6 +132,9 @@ nav a:hover,
     margin-bottom:15px;
 }
 
+/* ===========================
+   POR QUÉ ELEGIRNOS
+=========================== */
 .why{
     background:#fff;
     padding:70px 10%;
@@ -135,6 +156,9 @@ nav a:hover,
     margin-bottom:20px;
 }
 
+/* ===========================
+   ESTADÍSTICAS
+=========================== */
 .stats{
     background:#ffc107;
     color:#fff;
@@ -149,6 +173,9 @@ nav a:hover,
     margin-bottom:10px;
 }
 
+/* ===========================
+   CTA
+=========================== */
 .cta{
     text-align:center;
     padding:80px 20px;
@@ -160,6 +187,75 @@ nav a:hover,
     margin-bottom:20px;
 }
 
+/* ===========================
+   SECCIÓN AGENDAR CITA
+=========================== */
+.agenda{
+    display:flex;
+    justify-content:center;
+    padding:50px 20px;
+}
+
+.agenda-card{
+    width:420px;
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.icono{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.agenda-card h2{
+    color:#0088a9;
+    margin-bottom:10px;
+}
+
+.agenda-card p{
+    color:#666;
+    margin-bottom:25px;
+    line-height:1.6;
+}
+
+.servicios{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    margin-bottom:30px;
+}
+
+.servicios span{
+    background:#eef8fa;
+    padding:12px;
+    border-radius:10px;
+    color:#0088a9;
+    font-weight:bold;
+}
+
+.btn-agendar{
+    background:#00bcd4;
+    color:#fff;
+    border:none;
+    padding:16px 40px;
+    font-size:18px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-agendar:hover{
+    background:#0097a7;
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(0,188,212,.4);
+}
+
+/* ===========================
+   FOOTER
+=========================== */
 footer{
     background:#222;
     color:#fff;
@@ -167,23 +263,34 @@ footer{
     padding:25px;
 }
 
-@media(max-width:768px){
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width:768px){
 
-.hero h1{
-    font-size:35px;
-}
+    header .container{
+        flex-direction:column;
+    }
 
-header .container{
-    flex-direction:column;
-}
+    nav{
+        margin-top:15px;
+    }
 
-nav{
-    margin-top:15px;
-}
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
 
-nav a{
-    display:block;
-    margin:10px 0;
-}
+    .hero h1{
+        font-size:35px;
+    }
+
+    .agenda-card{
+        width:100%;
+    }
+
+    .servicios{
+        grid-template-columns:1fr;
+    }
 
 }
